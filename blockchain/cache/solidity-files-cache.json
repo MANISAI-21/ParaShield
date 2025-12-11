@@ -1,0 +1,42 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "C:\\Users\\13ara\\OneDrive\\Desktop\\Project\\ParaShield\\blockchain\\contracts\\AccessLog.sol": {
+      "lastModificationDate": 1765437134778,
+      "contentHash": "d1872f6ad67ac732bf8c5e042e0c7bc3",
+      "sourceName": "contracts/AccessLog.sol",
+      "solcConfig": {
+        "version": "0.8.28",
+        "settings": {
+          "evmVersion": "paris",
+          "optimizer": {
+            "enabled": false,
+            "runs": 200
+          },
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.18"
+      ],
+      "artifacts": [
+        "AccessLog",
+        "OwnableLite"
+      ]
+    }
+  }
+}

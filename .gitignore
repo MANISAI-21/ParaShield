@@ -1,0 +1,27 @@
+# Node modules
+node_modules/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+
+# Python
+_pycache_/
+*.pyc
+venv/
+
+# IDE files
+.vscode/
+.idea/
+
+# Build folders
+dist/
+build/
+coverage/

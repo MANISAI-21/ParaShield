@@ -1,0 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Rethink+Sans:ital,wght@0,400..800;1,400..800&display=swap');
+
+@import "tailwindcss";
+*{
+    font-family: "Outfit", sans-serif;
+}
